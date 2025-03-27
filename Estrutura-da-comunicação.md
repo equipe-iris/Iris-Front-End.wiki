@@ -2,7 +2,7 @@ Este documento tem como objetivo definir a tipagem da comunicação entre o fron
 
 **Importante**: necessário definir como vamos trabalhar com as filtragens de tempo, quais serão os períodos e como os endpoints vão lidar com filtros específicos para cada gráfico ou componente dos dashboards.
 
-***última atualização: 26/03/2025***
+***última atualização: 27/03/2025***
 
 ## Dashboards
 ### Cards de quantidades de chamados
@@ -34,11 +34,11 @@ interface CategoriaChamados {
 //exemplo
 let categorias_chamados: CategoriaChamados[] = [
 	{
-		categoria: "Dúvida",
+		categoria: "duvida", //lowercase e sem caracteres especiais
 		quantidade: 15
 	},
 	{
-		categoria: "Suporte",
+		categoria: "suporte",
 		quantidade: 40
 	}, ...
 ]
